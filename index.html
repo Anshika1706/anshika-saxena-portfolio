@@ -511,6 +511,23 @@ section{padding:65px 7%}
   border-radius:50%;
   background:#E3EBD9;
 }
+.script-text {
+  display: block;
+  font-family: 'Playfair Display', cursive;
+  font-style: italic;
+  font-size: 32px;
+  color: #8A9A78;
+  margin-bottom: 8px;
+}
+
+.hero-name {
+  display: block;
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(42px, 6vw, 68px);
+  font-weight: 700;
+  color: #344638;
+  line-height: 1.15;
+}
 </style>
 </head>
 <body>
@@ -527,7 +544,10 @@ section{padding:65px 7%}
 <header class="hero" id="home">
  <div class="hero-content">
   <div class="eyebrow"><i class="fa-solid fa-circle-check"></i> Welcome to my portfolio</div>
-  <h1>Hi, I'm <span>Anshika Saxena</span></h1>
+<h1>
+  <span class="script-text">Hi, I'm</span>
+  <span class="hero-name">Anshika Saxena</span>
+</h1>
   <h3>B.Tech CSE (AI) Student | Aspiring AI & Software Developer</h3>
   <p>I'm a technology enthusiast exploring Artificial Intelligence, programming and software development. I enjoy learning, creating and turning ideas into meaningful solutions.</p>
   <div class="buttons">
