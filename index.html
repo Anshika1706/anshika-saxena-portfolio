@@ -38,9 +38,12 @@ nav{
 .logo{font-size:25px;font-weight:700;color:var(--navy)}
 .logo span{color:#526B50}
 .links{display:flex;gap:28px;font-size:14px;font-weight:600;color:#52627b}
+.links a{
+  transition:color .3s ease;
+}
+
 .links a:hover{
   color:#526B50;
-  transition:color .3s ease;
 }
 .hero{
   min-height:650px;
@@ -108,8 +111,22 @@ nav{
   overflow:hidden;
 }
 .profile img{width:100%;height:100%;object-fit:cover}
-.float-card{position:absolute;bottom:25px;left:-50px;background:white;padding:13px 19px;border-radius:12px;box-shadow:0 8px 25px #16376520;font-size:13px;font-weight:700;color:var(--navy)}
-section{padding:90px 10%}
+.float-card{
+  position:absolute;
+  bottom:25px;
+  left:-50px;
+  background:#FFFEFA;
+  padding:13px 19px;
+  border-radius:18px;
+  box-shadow:0 8px 25px rgba(52,70,56,0.12);
+  font-size:13px;
+  font-weight:700;
+  color:#344638;
+}
+section{
+  padding:95px 10%;
+  transition:background .3s ease;
+}
 .section-heading{text-align:center;margin-bottom:48px}
 .section-heading small{
   color:#526B50;
@@ -117,6 +134,12 @@ section{padding:90px 10%}
   letter-spacing:2px;
 }
 .section-heading h2{
+  font-family:'Playfair Display',serif;
+  font-size:42px;
+  color:#344638;
+  margin-top:10px;
+  letter-spacing:0.5px;
+}
   font-family:'Playfair Display',serif;
   font-size:39px;
   color:#344638;
@@ -138,7 +161,14 @@ section{padding:90px 10%}
   padding:30px;
   box-shadow:0 8px 22px rgba(52,70,56,0.06);
 }
-.info-row{display:flex;justify-content:space-between;gap:12px;padding:14px 0;border-bottom:1px solid #dce7f8;font-size:14px}
+.info-row{
+  display:flex;
+  justify-content:space-between;
+  gap:12px;
+  padding:14px 0;
+  border-bottom:1px solid #DCE4D5;
+  font-size:14px;
+}
 .info-row:last-child{border:0}
 .info-row strong{color:var(--navy)}
 .about{background:#F5F1E6}
@@ -165,6 +195,13 @@ section{padding:90px 10%}
   font-size:21px;
   margin-bottom:16px;
 }
+.skill-icon{
+  transition:transform .3s ease, background .3s ease;
+}
+.skill-card:hover .skill-icon{
+  transform:scale(1.1) rotate(-5deg);
+  background:#DCE5D5;
+
 .skill-card h3{
   color:#344638;
   font-family:'Playfair Display',serif;
@@ -234,7 +271,12 @@ section{padding:90px 10%}
   font-size:24px;
   margin-bottom:14px;
 }
-.project-card p{color:var(--muted);font-size:14px}
+.project-card p{
+  color:var(--muted);
+  font-size:14px;
+  line-height:1.8;
+  margin-bottom:5px;
+}
 .tags{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0}
 .tags span{
   background:#E8EDE2;
@@ -253,7 +295,7 @@ section{padding:90px 10%}
 .project-link:hover{
   color:#344638;
   padding-left:5px;
-}.achievements{background:white}
+}.achievements{background:#E8EDE2}
 .achievement-box{
   background:linear-gradient(120deg,#344638,#687B63);
   color:white;
