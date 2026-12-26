@@ -100,11 +100,18 @@ nav{
   width:400px;
   height:470px;
   position:relative;
-  overflow:visible;
-  background:#A8B895;
-  padding:10px;
-  border-radius: 45% 55% 48% 52% / 52% 45% 55% 48%;
+  overflow:hidden;
+  border:10px solid #FFFEFA;
+  border-radius: 38% 62% 45% 55% / 48% 40% 60% 52%;
+  outline:4px solid #A8B895;
   box-shadow:0 22px 45px rgba(52,70,56,.18);
+}
+
+.profile img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  border-radius:inherit;
 }
 
 .profile img{
@@ -462,6 +469,25 @@ section{padding:65px 7%}
     width:260px;
     height:310px;
   }
+}
+/* Large Photo with Smooth Wavy Outline */
+
+.profile{
+  width:400px;
+  height:470px;
+  position:relative;
+  overflow:visible;
+  border:10px solid #FFFEFA;
+  border-radius:45% 55% 48% 52% / 52% 45% 55% 48%;
+  outline:4px solid #A8B895;
+  outline-offset:8px;
+}
+
+.profile img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  border-radius:inherit;
 }
 </style>
 </head>
