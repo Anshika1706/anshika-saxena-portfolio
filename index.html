@@ -56,7 +56,7 @@ section{padding:90px 10%}
 .section-heading small{color:var(--blue);font-weight:700;letter-spacing:2px}
 .section-heading h2{font-family:'Playfair Display',serif;font-size:39px;color:var(--navy);margin-top:7px}
 .section-heading p{color:var(--muted);margin-top:8px}
-.about{background:white}
+.about{background:#F5F1E6}
 .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}
 .about-text h3{font-size:25px;color:var(--navy);margin-bottom:15px}
 .about-text p{color:var(--muted);margin-bottom:15px}
@@ -64,34 +64,79 @@ section{padding:90px 10%}
 .info-row{display:flex;justify-content:space-between;gap:12px;padding:14px 0;border-bottom:1px solid #dce7f8;font-size:14px}
 .info-row:last-child{border:0}
 .info-row strong{color:var(--navy)}
-.skills{background:#f5f8ff}
+.about{background:#F5F1E6}
 .skill-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-.skill-card{background:white;border:1px solid #e7edfa;padding:28px 22px;border-radius:16px;transition:.3s}
-.skill-card:hover,.project-card:hover{transform:translateY(-7px);box-shadow:0 15px 35px #1e4c8b12}
+.skill-card{
+  background:#FFFEFA;
+  border:1px solid #DCE4D5;
+  padding:30px 24px;
+  border-radius:22px;
+  transition:all .35s ease;
+  box-shadow:0 8px 22px rgba(52,70,56,0.06);
+}
+.skill-card:hover,.project-card:hover{
+  transform:translateY(-8px);
+  box-shadow:0 18px 35px rgba(52,70,56,0.14);
+}
 .skill-icon{height:48px;width:48px;background:#eaf1ff;color:var(--blue);border-radius:13px;display:grid;place-items:center;font-size:21px;margin-bottom:16px}
 .skill-card h3{color:var(--navy);font-size:17px;margin-bottom:6px}
 .skill-card p{font-size:13px;color:var(--muted)}
-.education{background:white}
+.education{background:#F5F1E6}
 .edu-card{max-width:750px;margin:auto;border-left:3px solid var(--blue);padding:8px 0 8px 28px;position:relative;margin-bottom:30px}
 .edu-card:before{content:'';width:13px;height:13px;border-radius:50%;background:var(--blue);position:absolute;left:-8px;top:15px}
 .edu-card h3{color:var(--navy);font-size:20px}
 .edu-card p{color:var(--muted);font-size:14px}
 .year{color:var(--blue);font-weight:700;font-size:13px}
-.projects{background:#f5f8ff}
+.projects{background:#E8EDE2}
 .project-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:25px}
-.project-card{background:white;border:1px solid #e5ebf5;border-radius:18px;padding:30px;transition:.3s}
+.project-card{
+  background:#FFFEFA;
+  border:1px solid #DCE4D5;
+  border-radius:24px;
+  padding:32px;
+  transition:all .35s ease;
+  box-shadow:0 8px 25px rgba(52,70,56,0.07);
+}
 .project-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:22px}
-.project-icon{width:55px;height:55px;background:#eaf1ff;color:var(--blue);display:grid;place-items:center;border-radius:14px;font-size:23px}
-.project-card h3{color:var(--navy);font-size:22px;margin-bottom:12px}
+.project-icon{
+  width:58px;
+  height:58px;
+  background:#E8EDE2;
+  color:#526B50;
+  display:grid;
+  place-items:center;
+  border-radius:18px;
+  font-size:23px;
+}.project-card h3{
+  color:#344638;
+  font-family:'Playfair Display',serif;
+  font-size:24px;
+  margin-bottom:14px;
+}
 .project-card p{color:var(--muted);font-size:14px}
 .tags{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0}
-.tags span{background:#edf3ff;color:#2856a1;border-radius:5px;padding:5px 10px;font-size:11px;font-weight:700}
-.project-link{color:var(--blue);font-weight:700;font-size:14px}
-.achievements{background:white}
+.tags span{
+  background:#E8EDE2;
+  color:#40583F;
+  border-radius:20px;
+  padding:6px 13px;
+  font-size:11px;
+  font-weight:700;
+}
+.project-link{
+  color:#526B50;
+  font-weight:700;
+  font-size:14px;
+  transition:all .3s ease;
+}
+.project-link:hover{
+  color:#344638;
+  padding-left:5px;
+}.achievements{background:white}
 .achievement-box{background:linear-gradient(120deg,#173e7b,#2864e8);color:white;padding:38px;border-radius:20px;text-align:center}
 .achievement-box h3{font-size:25px;margin-bottom:10px}
 .achievement-box p{color:#e0eaff}
-.contact{background:#f5f8ff;text-align:center}
+.contact{background:#F5F1E6;text-align:center}
 .contact-box{max-width:650px;margin:auto}
 .contact-box p{color:var(--muted);margin:15px 0 25px}
 .socials{display:flex;justify-content:center;gap:15px;margin-top:28px}
