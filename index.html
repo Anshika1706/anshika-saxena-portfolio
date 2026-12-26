@@ -391,6 +391,69 @@ section{padding:65px 7%}
     text-align:center;
   }
 }
+/* SAGE GREEN WAVY HOME DESIGN */
+
+.hero{
+  background:
+    radial-gradient(ellipse at 100% 0%, #DCE5D1 0%, transparent 35%),
+    radial-gradient(ellipse at 0% 100%, #E3EBD9 0%, transparent 35%),
+    linear-gradient(120deg,#FFFEFA,#F5F1E6);
+  position:relative;
+  overflow:hidden;
+}
+
+/* Organic Wavy Photo Frame */
+.profile{
+  width:350px;
+  height:420px;
+  border-radius:42% 58% 60% 40% / 42% 38% 62% 58%;
+  border:9px solid #FFFEFA;
+  outline:3px solid #A8B895;
+  outline-offset:5px;
+  overflow:hidden;
+  background:#E3EBD9;
+  box-shadow:0 22px 45px rgba(52,70,56,.18);
+  transition:all .4s ease;
+}
+
+.profile img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  border-radius:inherit;
+}
+
+.profile:hover{
+  transform:translateY(-7px) rotate(1deg);
+}
+
+/* Soft Curvy Background */
+.hero::after{
+  content:"";
+  position:absolute;
+  width:420px;
+  height:100px;
+  bottom:-55px;
+  right:8%;
+  background:#DCE5D1;
+  border-radius:50%;
+  transform:rotate(-8deg);
+  z-index:0;
+  pointer-events:none;
+}
+
+.hero-content,
+.profile-wrap{
+  position:relative;
+  z-index:1;
+}
+
+@media(max-width:768px){
+  .profile{
+    width:260px;
+    height:310px;
+  }
+}
 </style>
 </head>
 <body>
