@@ -71,7 +71,7 @@ nav{
 }
 .hero h1 .script-text{color:#526B50}
 .hero h3{
-  font-size:21px;
+  font-size:24px;
   color:#687B63;
   font-weight:600;
 }
@@ -413,7 +413,17 @@ section{padding:65px 7%}
   position:relative;
   overflow:hidden;
 }
-
+.hero::before{
+  content:"";
+  position:absolute;
+  top:25px;
+  left:25px;
+  width:65px;
+  height:65px;
+  background: url("https://www.svgrepo.com/show/521654/leaf.svg") center/contain no-repeat;
+  opacity:0.18;
+  pointer-events:none;
+}
 /* Organic Wavy Photo Frame */
 .profile{
   width:350px;
@@ -541,6 +551,24 @@ section{padding:65px 7%}
   font-weight: 700;
   color: #344638;
   line-height: 1.15;
+}
+nav{
+  display:flex;
+  justify-content:center;
+}
+
+nav ul{
+  justify-content:center;
+  margin-left:auto;
+  margin-right:auto;
+}
+header{
+  justify-content:center;
+}
+
+header nav{
+  margin-left:auto;
+  margin-right:auto;
 }
 </style>
 </head>
