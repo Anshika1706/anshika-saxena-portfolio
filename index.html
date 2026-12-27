@@ -741,6 +741,30 @@ nav{
   box-sizing:border-box !important;
   z-index:30 !important;
 }
+/* Sage Green Wave Around Photo */
+.profile-wrap::after{
+  content:"";
+  position:absolute;
+  width:440px;
+  height:440px;
+  left:50%;
+  top:55%;
+  transform:translate(-50%,-50%) rotate(-12deg);
+  background:#DCE5D1;
+  border-radius:45% 55% 60% 40% / 55% 45% 55% 45%;
+  opacity:0.65;
+  z-index:0;
+  pointer-events:none;
+}
+
+.profile{
+  position:relative;
+  z-index:2;
+}
+
+.profile-wrap .float-card{
+  z-index:30 !important;
+}
 </style>
 </head>
 <body>
