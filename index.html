@@ -729,6 +729,84 @@ nav{
   color:#344638;
   z-index:50 !important;
 }
+/* ABOUT SECTION - PROFILE INFORMATION CARDS */
+
+.about{
+  background:#F5F1E6;
+}
+
+.about-grid{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:55px;
+  align-items:center;
+}
+
+.about-text h3{
+  font-family:'Playfair Display',serif;
+  font-size:28px;
+  color:#344638;
+  margin-bottom:20px;
+}
+
+.about-text p{
+  line-height:1.9;
+  margin-bottom:18px;
+}
+
+.info-card{
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:15px;
+  padding:0;
+  background:transparent;
+  border:0;
+  box-shadow:none;
+}
+
+.info-row{
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  gap:7px;
+  min-height:105px;
+  padding:20px;
+  background:#FFFEFA;
+  border:1px solid #DCE4D5;
+  border-radius:20px;
+  box-shadow:0 8px 22px rgba(52,70,56,.07);
+  transition:all .3s ease;
+}
+
+.info-row:hover{
+  transform:translateY(-5px);
+  background:#E8EDE2;
+  box-shadow:0 12px 25px rgba(52,70,56,.12);
+}
+
+.info-row strong{
+  color:#687B63;
+  font-size:12px;
+  text-transform:uppercase;
+  letter-spacing:1px;
+}
+
+.info-row span{
+  color:#344638;
+  font-size:15px;
+  font-weight:700;
+}
+
+.info-row:last-child{
+  grid-column:span 2;
+}
+
+@media(max-width:800px){
+  .about-grid{
+    grid-template-columns:1fr;
+    gap:30px;
+  }
+}
 </style>
 </head>
 <body>
