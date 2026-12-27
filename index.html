@@ -37,7 +37,28 @@ nav{
 }
 .logo{font-size:25px;font-weight:700;color:var(--navy)}
 .logo span{color:#526B50}
-.links{display:flex;gap:28px;font-size:14px;font-weight:600;color:#52627b}
+.links{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:12px;
+  font-size:14px;
+  font-weight:600;
+}
+
+.links a{
+  color:#344638;
+  background:#E3EBD9;
+  padding:12px 18px;
+  border-radius:30px;
+  text-decoration:none;
+  transition:all 0.3s ease;
+}
+
+.links a:hover{
+  background:#8A9A78;
+  color:#FFFFFF;
+}
 .links a{
   transition:color .3s ease;
 }
@@ -606,6 +627,25 @@ nav{
   gap:28px;
 }
 
+/* Wavy Line beside Hi, I'm */
+.script-text{
+  position:relative;
+  width:fit-content;
+}
+
+.script-text::after{
+  content:"";
+  position:absolute;
+  width:170px;
+  height:28px;
+  left:calc(100% + 12px);
+  top:50%;
+  transform:translateY(-50%);
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 170 28'%3E%3Cpath d='M2 15 Q25 -5 48 15 T94 15 T140 15 T168 15' fill='none' stroke='%238A9A78' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E");
+  background-size:contain;
+  background-repeat:no-repeat;
+  pointer-events:none;
+}
 </style>
 </head>
 <body>
