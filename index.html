@@ -731,18 +731,21 @@ nav{
   color:#344638;
   z-index:50 !important;
 }
-/* Soft Decorative Leaves */
+/* Decorative Sage Leaves */
 .profile-wrap::after{
   content:"";
   position:absolute;
-  width:100px;
-  height:120px;
-  right:-35px;
-  top:-25px;
-  background:url("https://www.svgrepo.com/show/521654/leaf.svg") center/contain no-repeat;
-  opacity:0.35;
+  width:75px;
+  height:110px;
+  right:-25px;
+  top:-20px;
+  background:
+    radial-gradient(ellipse 10px 25px at 50% 15%, #8A9A78 98%, transparent 100%),
+    radial-gradient(ellipse 10px 25px at 25% 40%, #A3B18A 98%, transparent 100%),
+    radial-gradient(ellipse 10px 25px at 75% 60%, #8A9A78 98%, transparent 100%);
   transform:rotate(35deg);
-  z-index:0;
+  opacity:0.65;
+  z-index:2;
   pointer-events:none;
 }
 </style>
