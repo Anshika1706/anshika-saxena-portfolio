@@ -1322,11 +1322,14 @@ nav{
 <script>
 const educationCards = document.querySelectorAll('.education .edu-card');
 
-const educationObserver = new IntersectionObserver((entries, observer) => {
+const educationObserver = new IntersectionObserver((entries) => {
   entries.forEach(entry => {
     if (entry.isIntersecting) {
+      entry.target.classList.remove('show-card');
+      void entry.target.offsetWidth;
       entry.target.classList.add('show-card');
-      observer.unobserve(entry.target);
+    } else {
+      entry.target.classList.remove('show-card');
     }
   });
 }, {
