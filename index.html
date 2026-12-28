@@ -866,6 +866,24 @@ nav{
 .about-text p:last-child{
   margin-bottom:0;
 }
+/* NOTE POSITION AND WAVY HANGING STRING */
+
+.about-text{
+  margin-top:15px;
+}
+
+.about-text::before{
+  content:"";
+  position:absolute;
+  width:90px;
+  height:65px;
+  top:-64px;
+  left:50%;
+  transform:translateX(-50%);
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 90 65'%3E%3Cpath d='M45 0 Q15 12 45 24 T45 48 T45 65' fill='none' stroke='%2371875D' stroke-width='2.5'/%3E%3C/svg%3E");
+  background-repeat:no-repeat;
+  background-size:contain;
+}
 </style>
 </head>
 <body>
