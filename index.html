@@ -1154,33 +1154,34 @@ nav{
     width:20px;
   }
 }
-/* EDUCATION TIMELINE - REVERSE ANIMATION */
+/* EDUCATION SCROLL ANIMATION */
+
+.education .edu-card{
+  opacity:0;
+  transform:translateY(35px);
+}
+
+.education .edu-card.show-card{
+  animation:educationEnter .8s ease forwards;
+}
+
+.education .edu-card.show-card:nth-of-type(2){
+  animation-delay:1.2s;
+}
+
+.education .edu-card.show-card:nth-of-type(3){
+  animation-delay:.7s;
+}
+
+.education .edu-card.show-card:nth-of-type(4){
+  animation-delay:.2s;
+}
 
 @keyframes educationEnter{
-  from{
-    opacity:0;
-    transform:translateY(35px);
-  }
   to{
     opacity:1;
     transform:translateY(0);
   }
-}
-
-.education .edu-card{
-  animation:educationEnter .8s ease both;
-}
-
-.education .edu-card:nth-of-type(2){
-  animation-delay:1.2s;
-}
-
-.education .edu-card:nth-of-type(3){
-  animation-delay:.7s;
-}
-
-.education .edu-card:nth-of-type(4){
-  animation-delay:.2s;
 }
 </style>
 </head>
