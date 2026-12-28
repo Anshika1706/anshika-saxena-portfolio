@@ -1051,6 +1051,37 @@ nav{
   color:#40583F;
   font-weight:800;
 }
+/* MOBILE NAVIGATION FIX */
+
+@media(max-width:768px){
+  nav{
+    display:flex !important;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+    height:auto;
+    padding:15px 12px;
+    gap:12px;
+  }
+
+  .logo{
+    display:block;
+    font-size:22px;
+  }
+
+  .links{
+    width:100%;
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:9px;
+  }
+
+  .links a{
+    padding:9px 15px;
+    font-size:13px;
+  }
+}
 </style>
 </head>
 <body>
