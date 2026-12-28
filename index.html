@@ -986,6 +986,30 @@ nav{
     grid-template-columns:1fr;
   }
 }
+/* FIX SKILLS HEADING ALIGNMENT */
+
+.skills .section-heading small::before,
+.skills .section-heading small::after{
+  display:none;
+}
+
+.skills .section-heading h2{
+  display:table;
+  margin:10px auto 12px;
+  padding:0 65px;
+  position:relative;
+}
+
+.skills .section-heading h2::before,
+.skills .section-heading h2::after{
+  width:55px;
+  height:2px;
+  top:50%;
+}
+
+.skills .section-heading p{
+  margin:10px auto 0;
+}
 </style>
 </head>
 <body>
