@@ -887,6 +887,105 @@ nav{
 .about-text{
   margin-top:-10px;
 }
+/* SKILLS SECTION - SOFT SAGE DESIGN */
+
+.skills{
+  background:#F5F1E6;
+}
+
+.skills .section-heading{
+  margin-bottom:45px;
+}
+
+.skills .section-heading h2{
+  position:relative;
+  display:inline-block;
+  padding:0 65px;
+  margin-bottom:12px;
+}
+
+.skills .section-heading h2::before,
+.skills .section-heading h2::after{
+  content:"";
+  position:absolute;
+  top:50%;
+  width:55px;
+  height:2px;
+  background:#A8B895;
+}
+
+.skills .section-heading h2::before{
+  right:100%;
+}
+
+.skills .section-heading h2::after{
+  left:100%;
+}
+
+.skills .section-heading p{
+  display:table;
+  margin:10px auto 0;
+  padding:6px 22px;
+  border:1px solid #A8B895;
+  border-radius:30px;
+  background:#FFFEFA;
+  color:#526B50;
+  font-size:13px;
+}
+
+.skill-grid{
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:18px;
+}
+
+.skill-card{
+  min-height:155px;
+  padding:24px 20px;
+  text-align:center;
+  background:#FFFEFA;
+  border:1px solid #DCE4D5;
+  border-radius:20px;
+  box-shadow:0 7px 18px rgba(52,70,56,.09);
+  transition:all .3s ease;
+}
+
+.skill-icon{
+  margin:0 auto 12px;
+  width:48px;
+  height:48px;
+  border-radius:50%;
+  background:#E8EDE2;
+  color:#526B50;
+}
+
+.skill-card h3{
+  font-size:18px;
+  margin-bottom:7px;
+}
+
+.skill-card p{
+  font-size:13px;
+  line-height:1.5;
+}
+
+.skill-card:hover{
+  transform:translateY(-6px);
+  border-color:#A8B895;
+  box-shadow:0 12px 25px rgba(52,70,56,.13);
+}
+
+@media(max-width:800px){
+  .skill-grid{
+    grid-template-columns:repeat(2,minmax(0,1fr));
+  }
+}
+
+@media(max-width:450px){
+  .skill-grid{
+    grid-template-columns:1fr;
+  }
+}
 </style>
 </head>
 <body>
