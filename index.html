@@ -1319,5 +1319,21 @@ nav{
 </section>
 
 <footer>© 2026 Anshika Saxena | Designed with curiosity and creativity.</footer>
+<script>
+const educationCards = document.querySelectorAll('.education .edu-card');
+
+const educationObserver = new IntersectionObserver((entries, observer) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('show-card');
+      observer.unobserve(entry.target);
+    }
+  });
+}, {
+  threshold: 0.25
+});
+
+educationCards.forEach(card => educationObserver.observe(card));
+</script>
 </body>
 </html>
