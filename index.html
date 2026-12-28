@@ -821,39 +821,54 @@ nav{
   background:#879B7D;
   display:block;
 }
-/* CURIOUS MIND - HANGING NOTE */
+/* FULL ABOUT INTRODUCTION HANGING NOTE */
 
-.about-text h3{
+.about-text{
   position:relative;
   background:#FFFEFA;
   border:2px dashed #B8C99F;
-  border-radius:18px;
-  padding:28px 22px;
-  margin:55px 0 28px;
-  text-align:center;
-  box-shadow:0 10px 25px rgba(75,95,60,.13);
-  transform:rotate(-1deg);
+  border-radius:25px;
+  padding:35px 28px;
+  margin-top:55px;
+  box-shadow:0 12px 28px rgba(75,95,60,.13);
+  transform:rotate(-0.5deg);
 }
 
-.about-text h3::before{
+.about-text::before{
   content:"";
   position:absolute;
-  width:2px;
+  width:70px;
   height:55px;
-  background:#82966E;
   top:-55px;
   left:50%;
+  transform:translateX(-50%);
+  background:
+  url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 70 55'%3E%3Cpath d='M35 0 Q10 15 35 28 T35 55' fill='none' stroke='%2371875D' stroke-width='2'/%3E%3C/svg%3E")
+  center/contain no-repeat;
 }
 
+.about-text h3{
+  background:transparent;
+  border:0;
+  box-shadow:none;
+  transform:none;
+  padding:0;
+  margin:0 0 22px;
+  text-align:center;
+}
+
+.about-text h3::before,
 .about-text h3::after{
-  content:"♡";
-  position:absolute;
-  top:-24px;
-  left:calc(50% - 12px);
-  color:#71875D;
-  font-size:27px;
-  background:#F5F1E6;
-  line-height:1;
+  display:none;
+}
+
+.about-text p{
+  line-height:1.9;
+  margin-bottom:18px;
+}
+
+.about-text p:last-child{
+  margin-bottom:0;
 }
 </style>
 </head>
