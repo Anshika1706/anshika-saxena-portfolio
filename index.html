@@ -289,58 +289,109 @@ section{
   font-size:13px;
 }
 
+/* PROJECTS SECTION */
 .projects{
-  background:#E8EDE2;
-}
-.project-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:25px}
-.project-card{
   background:#FFFEFA;
-  border:1px solid #DCE4D5;
-  border-radius:24px;
-  padding:32px;
-  transition:all .35s ease;
-  box-shadow:0 8px 25px rgba(52,70,56,0.07);
+  position:relative;
+  overflow:hidden;
 }
-.project-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:22px}
+
+.projects .section-heading small{
+  color:#526B50;
+  letter-spacing:3px;
+  font-weight:800;
+}
+
+.projects .section-heading h2{
+  color:#344638;
+}
+
+.projects .section-heading p{
+  color:#647568;
+  font-weight:600;
+}
+
+.project-grid{
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:30px;
+}
+
+.project-card{
+  background:#F4F5ED;
+  border:1px solid #DCE4D5;
+  border-radius:28px;
+  padding:35px;
+  transition:all .35s ease;
+  box-shadow:0 8px 25px rgba(52,70,56,.07);
+  position:relative;
+  overflow:hidden;
+}
+
+.project-card:hover{
+  transform:translateY(-8px);
+  box-shadow:0 16px 35px rgba(52,70,56,.13);
+  border-color:#A8B895;
+}
+
+.project-top{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  margin-bottom:28px;
+}
+
 .project-icon{
-  width:58px;
-  height:58px;
-  background:#E8EDE2;
+  width:65px;
+  height:65px;
+  background:#DCE5D5;
   color:#526B50;
   display:grid;
   place-items:center;
-  border-radius:18px;
-  font-size:23px;
-}.project-card h3{
+  border-radius:20px;
+  font-size:26px;
+}
+
+.project-card h3{
   color:#344638;
   font-family:'Playfair Display',serif;
-  font-size:24px;
+  font-size:27px;
   margin-bottom:14px;
 }
+
 .project-card p{
-  color:var(--muted);
+  color:#647568;
   font-size:14px;
-  line-height:1.8;
+  line-height:1.9;
   margin-bottom:5px;
 }
-.tags{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0}
+
+.tags{
+  display:flex;
+  flex-wrap:wrap;
+  gap:9px;
+  margin:22px 0;
+}
+
 .tags span{
-  background:#E8EDE2;
+  background:#E1E9DA;
   color:#40583F;
   border-radius:20px;
-  padding:6px 13px;
+  padding:7px 14px;
   font-size:11px;
   font-weight:700;
 }
+
 .project-link{
   color:#526B50;
-  font-weight:700;
+  font-weight:800;
   font-size:14px;
   transition:all .3s ease;
 }
+
 .project-link:hover{
   color:#344638;
-  padding-left:5px;
+  padding-left:6px;
 }.achievements{background:#E8EDE2}
 .achievement-box{
   background:linear-gradient(120deg,#344638,#687B63);
@@ -1183,6 +1234,85 @@ nav{
     transform:translateY(0);
   }
 }
+/* PROJECTS HEADING DECORATION */
+
+.projects .section-heading small{
+  display:inline-flex;
+  align-items:center;
+  gap:12px;
+}
+
+.projects .section-heading small::before,
+.projects .section-heading small::after{
+  content:"";
+  width:45px;
+  height:1px;
+  background:#A8B895;
+}
+
+.projects .section-heading small::after{
+  display:block;
+}
+/* PROJECT VISUAL AREAS */
+
+.project-visual{
+  height:155px;
+  border-radius:20px;
+  background:linear-gradient(135deg,#E1E9DA,#F0F2E9);
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  gap:12px;
+  margin-bottom:25px;
+  color:#526B50;
+  transition:all .35s ease;
+}
+
+.project-visual i{
+  font-size:48px;
+}
+
+.project-visual span{
+  font-size:13px;
+  font-weight:700;
+  letter-spacing:.5px;
+}
+
+.project-card:hover .project-visual{
+  background:linear-gradient(135deg,#D5E1CE,#E8EDE2);
+  transform:scale(1.02);
+}
+/* PROJECTS MOBILE RESPONSIVE */
+
+@media(max-width:800px){
+  .project-grid{
+    grid-template-columns:1fr;
+    gap:22px;
+  }
+
+  .project-card{
+    padding:25px;
+  }
+
+  .project-visual{
+    height:140px;
+  }
+}
+
+@media(max-width:450px){
+  .project-card h3{
+    font-size:24px;
+  }
+
+  .project-card p{
+    font-size:13px;
+  }
+
+  .projects .section-heading h2{
+    font-size:36px;
+  }
+}
 </style>
 </head>
 <body>
@@ -1277,7 +1407,11 @@ nav{
  <div class="project-grid">
   <div class="project-card">
    <div class="project-top"><div class="project-icon"><i class="fa-solid fa-heart-pulse"></i></div><i class="fa-solid fa-arrow-up-right-from-square" style="color:#526B50"></i></div>
-   <h3>ArogyaX</h3>
+<div class="project-visual arogyax-visual">
+  <i class="fa-solid fa-heart-pulse"></i>
+  <span>Smart Healthcare Solution</span>
+</div>  
+    <h3>ArogyaX</h3>
    <p>A healthcare technology project concept focused on improving healthcare access through smart health records, teleconsultation, emergency assistance and AI-enabled support.</p>
   <div class="tags">
     <span>Team Project</span>
@@ -1289,7 +1423,11 @@ nav{
   </div>
   <div class="project-card">
    <div class="project-top"><div class="project-icon"><i class="fa-solid fa-laptop-code"></i></div><i class="fa-solid fa-arrow-up-right-from-square" style="color:#526B50"></i></div>
-   <h3>Personal Portfolio</h3>
+ <div class="project-visual portfolio-visual">
+  <i class="fa-solid fa-laptop-code"></i>
+  <span>Personal Website Design</span>
+</div>  
+    <h3>Personal Portfolio</h3>
    <p>A personal website designed to showcase my education, technical skills, projects and professional journey.</p>
    <div class="tags"><span>HTML</span><span>CSS</span><span>Web Design</span></div>
    <a class="project-link" href="https://anshika1706.github.io/anshika-saxena-portfolio/" target="_blank">Explore Portfolio <i class="fa-solid fa-arrow-right"></i></a>
