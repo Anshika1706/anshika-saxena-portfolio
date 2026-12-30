@@ -1341,6 +1341,65 @@ nav{
   margin:15px 0;
   gap:7px;
 }
+/* PROJECT BUTTON DESIGN */
+
+.project-link{
+  display:inline-flex;
+  align-items:center;
+  gap:9px;
+  padding:10px 18px;
+  background:#526B50;
+  color:#FFFEFA;
+  border-radius:25px;
+  font-size:13px;
+  text-decoration:none;
+  transition:all .3s ease;
+}
+
+.project-link:hover{
+  background:#344638;
+  color:#FFFEFA;
+  padding-left:22px;
+  transform:translateY(-2px);
+}
+.project-card .project-link{
+  margin-top:12px;
+}
+
+.project-card{
+  display:flex;
+  flex-direction:column;
+  align-items:flex-start;
+}
+
+.project-card .tags{
+  margin-bottom:18px;
+}
+.project-card .project-link{
+  min-height:40px;
+  justify-content:center;
+  margin-top:auto;
+}
+
+.project-card{
+  min-height:390px;
+}
+.project-card{
+  transition:transform .35s ease, box-shadow .35s ease;
+}
+
+.project-card:hover{
+  transform:translateY(-7px);
+  box-shadow:0 18px 35px rgba(52,70,56,.14);
+}
+
+.project-visual i{
+  transition:transform .35s ease;
+}
+
+.project-card:hover .project-visual i{
+  transform:scale(1.12);
+}
 </style>
 </head>
 <body>
