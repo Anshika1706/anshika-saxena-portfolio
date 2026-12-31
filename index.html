@@ -1400,6 +1400,91 @@ nav{
 .project-card:hover .project-visual i{
   transform:scale(1.12);
 }
+/* PROJECT CARDS - REFERENCE STYLE */
+
+.project-card{
+  display:flex;
+  flex-direction:row;
+  align-items:center;
+  gap:24px;
+  padding:24px;
+  min-height:340px;
+  background:#FFFEFA;
+  border:1px solid #E5E8D9;
+  border-radius:28px;
+  box-shadow:0 8px 22px rgba(52,70,56,.09);
+}
+
+.project-top{
+  display:none;
+}
+
+.project-visual{
+  flex:0 0 38%;
+  width:38%;
+  height:260px;
+  margin:0;
+  border-radius:24px;
+}
+
+.project-content{
+  flex:1;
+  min-width:0;
+  display:flex;
+  flex-direction:column;
+  align-items:flex-start;
+}
+
+.project-content h3{
+  font-size:27px;
+  color:#344638;
+  margin-bottom:14px;
+}
+
+.project-content p{
+  font-size:15px;
+  line-height:1.6;
+  color:#40443B;
+}
+
+.project-content .tags{
+  display:flex;
+  flex-wrap:wrap;
+  margin:16px 0;
+}
+
+.project-content .project-link{
+  width:100%;
+  justify-content:space-between;
+  background:transparent;
+  color:#526B50;
+  padding:8px 0;
+  font-size:15px;
+  font-weight:700;
+}
+
+.project-content .project-link i{
+  width:42px;
+  height:42px;
+  border-radius:50%;
+  background:#E1E9DA;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+
+@media(max-width:800px){
+  .project-card{
+    flex-direction:column;
+    align-items:stretch;
+  }
+
+  .project-visual{
+    width:100%;
+    flex-basis:auto;
+    height:190px;
+  }
+}
 </style>
 </head>
 <body>
@@ -1500,39 +1585,42 @@ nav{
   <i class="fa-solid fa-heart-pulse"></i>
   <span>Smart Healthcare Solution</span>
 </div>  
-    <h3>ArogyaX</h3>
-   <p>A healthcare technology project concept focused on improving healthcare access through smart health records, teleconsultation, emergency assistance and AI-enabled support.</p>
+<div class="project-content">
+  <h3>ArogyaX</h3>
+
+  <p>A healthcare technology project concept focused on improving healthcare access through smart health records, teleconsultation, emergency assistance and AI-enabled support.</p>
+
   <div class="tags">
     <span>Team Project</span>
     <span>AI</span>
     <span>Healthcare</span>
     <span>Smart Health</span>
-</div>
-   <a class="project-link" href="https://github.com/vijaychaudhary998425-png/AarogyX_Project" target="_blank">View Project <i class="fa-solid fa-arrow-right"></i></a>
-  </div>
- <div class="project-card">
-  <div class="project-top">
-    <i class="fa-solid fa-arrow-up-right-from-square" style="color:#526B50"></i>
   </div>
 
+  <a class="project-link" href="https://github.com/vijaychaudhary998425-png/AarogyX_Project" target="_blank">
+    View Project <i class="fa-solid fa-arrow-right"></i>
+  </a>
+</div>  </div>
+ <div class="project-card">
   <div class="project-visual portfolio-visual">
     <i class="fa-solid fa-laptop-code"></i>
     <span>Personal Website Design</span>
   </div>
 
-  <h3>Personal Portfolio</h3>
+  <div class="project-content">
+    <h3>Personal Portfolio</h3>
+    <p>A personal website designed to showcase my education, technical skills, projects and professional journey.</p>
 
-  <p>A personal website designed to showcase my education, technical skills, projects and professional journey.</p>
+    <div class="tags">
+      <span>HTML</span>
+      <span>CSS</span>
+      <span>Web Design</span>
+    </div>
 
-  <div class="tags">
-    <span>HTML</span>
-    <span>CSS</span>
-    <span>Web Design</span>
+    <a class="project-link" href="https://anshika1706.github.io/anshika-saxena-portfolio/" target="_blank">
+      Explore Portfolio <i class="fa-solid fa-arrow-right"></i>
+    </a>
   </div>
-
-  <a class="project-link" href="https://anshika1706.github.io/anshika-saxena-portfolio/" target="_blank">
-    Explore Portfolio <i class="fa-solid fa-arrow-right"></i>
-  </a>
 </div>
 </section>
 
