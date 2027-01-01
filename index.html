@@ -1674,6 +1674,37 @@ nav{
     font-size:34px;
   }
 }
+/* SOFT DECORATIVE PROJECT BACKGROUND */
+
+.project-visual{
+  position:relative;
+  overflow:hidden;
+  isolation:isolate;
+}
+
+.project-visual::before{
+  content:"";
+  position:absolute;
+  width:125px;
+  height:125px;
+  border:1px solid rgba(82,107,80,.16);
+  border-radius:50%;
+  top:-45px;
+  right:-35px;
+  z-index:-1;
+}
+
+.project-visual::after{
+  content:"";
+  position:absolute;
+  width:85px;
+  height:85px;
+  border:1px solid rgba(82,107,80,.16);
+  border-radius:50%;
+  bottom:-35px;
+  left:-25px;
+  z-index:-1;
+}
 </style>
 </head>
 <body>
