@@ -1485,6 +1485,96 @@ nav{
     height:190px;
   }
 }
+/* AROGYAX MEDICAL ILLUSTRATION */
+
+.arogyax-visual{
+  background:#E8EDE2;
+  position:relative;
+  overflow:hidden;
+}
+
+.medical-icons{
+  width:190px;
+  height:150px;
+  position:relative;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  background:#DCE5D5;
+  border-radius:45% 35% 40% 30%;
+}
+
+.medical-icons i{
+  position:absolute;
+  color:#526B50;
+}
+
+.medical-icons i:nth-child(1){
+  font-size:65px;
+  left:25px;
+  top:25px;
+}
+
+.medical-icons i:nth-child(2){
+  font-size:42px;
+  right:18px;
+  bottom:15px;
+}
+
+.medical-icons i:nth-child(3){
+  font-size:32px;
+  right:12px;
+  top:12px;
+}
+/* PORTFOLIO ILLUSTRATION */
+
+.portfolio-visual{
+  background:#E8EDE2;
+  position:relative;
+  overflow:hidden;
+}
+
+.portfolio-icons{
+  width:190px;
+  height:150px;
+  position:relative;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  background:#DCE5D5;
+  border-radius:35px;
+}
+
+.portfolio-icons i{
+  position:absolute;
+  color:#526B50;
+  background:#F5F1E6;
+  padding:13px;
+  border-radius:15px;
+  font-size:27px;
+  box-shadow:0 4px 10px rgba(52,70,56,.10);
+}
+
+.portfolio-icons i:nth-child(1){
+  font-size:48px;
+  left:65px;
+  top:45px;
+}
+
+.portfolio-icons i:nth-child(2){
+  left:12px;
+  top:15px;
+}
+
+.portfolio-icons i:nth-child(3){
+  right:12px;
+  top:15px;
+}
+
+.portfolio-icons i:nth-child(4){
+  right:15px;
+  bottom:12px;
+}
 </style>
 </head>
 <body>
@@ -1575,16 +1665,20 @@ nav{
 </section>
 
 <section class="projects" id="projects">
- <div class="section-heading"><small>WHAT I'M BUILDING</small><h2>Featured Projects</h2><p>Ideas and projects from my learning journey.</p></div>
+ <div class="section-heading"><small>WHAT I'M BUILDING</small><h2>My Projects</h2><p>Turning ideas into real-world solutions ✨</p></div>
  <div class="project-grid">
   <div class="project-card">
   <div class="project-top">
   <i class="fa-solid fa-arrow-up-right-from-square" style="color:#526B50"></i>
 </div>
 <div class="project-visual arogyax-visual">
-  <i class="fa-solid fa-heart-pulse"></i>
+  <div class="medical-icons">
+    <i class="fa-solid fa-heart-pulse"></i>
+    <i class="fa-solid fa-stethoscope"></i>
+    <i class="fa-solid fa-plus"></i>
+  </div>
   <span>Smart Healthcare Solution</span>
-</div>  
+</div>
 <div class="project-content">
   <h3>ArogyaX</h3>
 
@@ -1602,10 +1696,15 @@ nav{
   </a>
 </div>  </div>
  <div class="project-card">
-  <div class="project-visual portfolio-visual">
-    <i class="fa-solid fa-laptop-code"></i>
-    <span>Personal Website Design</span>
+ <div class="project-visual portfolio-visual">
+  <div class="portfolio-icons">
+    <i class="fa-solid fa-laptop"></i>
+    <i class="fa-solid fa-globe"></i>
+    <i class="fa-solid fa-gear"></i>
+    <i class="fa-solid fa-user"></i>
   </div>
+  <span>Personal Website Design</span>
+</div>
 
   <div class="project-content">
     <h3>Personal Portfolio</h3>
